@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Кадрирующая рамка на скруглённом квадрате (без fillType — на API 23 его нет). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF006A6A"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+    <path android:fillColor="#FFD0F5F0"
+        android:pathData="M15,8h3v17a5,5 0 0 0 5,5h17v3h-17a8,8 0 0 1 -8,-8z" />
+    <path android:fillColor="#FFD0F5F0"
+        android:pathData="M33,40h-3v-17a5,5 0 0 0 -5,-5h-17v-3h17a8,8 0 0 1 8,8z" />
+    <path android:fillColor="#FF80CBC4"
+        android:pathData="M10,15h3v-2h2v3h-3v3h-2z" />
+    <path android:fillColor="#FF80CBC4"
+        android:pathData="M38,33h-3v2h-2v-3h3v-3h2z" />
+</vector>
